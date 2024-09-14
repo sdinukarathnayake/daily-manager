@@ -1,0 +1,18 @@
+<!-- res/drawable/round_checkbox.xml -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Checked state (with tick icon) -->
+    <item android:state_checked="true">
+        <layer-list>
+            <item android:drawable="@drawable/checked_icon" android:gravity="center"/>
+        </layer-list>
+    </item>
+
+    <!-- Unchecked state (no tick) -->
+    <item android:state_checked="false">
+        <layer-list>
+            <item android:drawable="@drawable/unchecked_icon" android:gravity="center"/>
+        </layer-list>
+    </item>
+
+</selector>
