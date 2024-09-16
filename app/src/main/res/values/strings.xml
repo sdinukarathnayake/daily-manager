@@ -1,0 +1,52 @@
+<resources>
+    <!-- common -->
+    <string name="app_name">Daily Manager</string>
+    <string name="btn_back">Back</string>
+    <string name="sample_task">Example Task Name</string>
+
+
+    <!-- home activity -->
+    <string name="no_task">No Tasks Available</string>
+    <string name="btn_add_task">Add Task</string>
+
+
+    <!-- create task activity -->
+    <string name="create_task">Create New Task</string>
+    <string name="task_name">Task Name :</string>
+    <string name="your_task_name">Enter your task name</string>
+    <string name="priority">Task Priority :</string>
+    <string name="due_date_text">Set Task Due Date and Time</string>
+    <string name="due_date">Due Date</string>
+    <string name="due_time">Due Time</string>
+    <string name="reminder_date_text">Set Task Reminder</string>
+    <string name="reminder_date">Reminder Date</string>
+    <string name="reminder_time">Reminder Time</string>
+    <string name="create_task_btn">Create Task</string>
+
+    <string-array name="array_priority">
+        <item>Select Priority</item>
+        <item>None</item>
+        <item>Low</item>
+        <item>Medium</item>
+        <item>High</item>
+    </string-array>
+
+
+    <!-- view task activity -->
+    <string name="view_task">View Tasks</string>
+    <string name="btn_update">Update</string>
+    <string name="btn_delete">Delete</string>
+
+
+    <!-- stop watch activity -->
+    <string name="stop_watch_header">Track Your Working Time</string>
+    <string name="btn_start">Start</string>
+    <string name="btn_stop">Stop</string>
+    <string name="btn_reset">Reset</string>
+    <string name="time">00:00:00</string>
+    <string name="appwidget_text">EXAMPLE</string>
+    <string name="add_widget">Add widget</string>
+    <string name="app_widget_description">This is an app widget description</string>
+
+
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- primary colour -->
+    <color name="blue_100">#E9FBFF</color>
+    <color name="blue_200">#CAF0F8</color>
+    <color name="blue_300">#90E0EF</color>
+
+    <!-- secondary colour -->
+    <color name="blue_500">#0D63A8</color>
+    <color name="blue_400">#00B4D8</color>
+
+    <!-- accent colour -->
+    <color name="blue_700">#03045E</color>
+    <color name="blue_600">#3F51B5</color>
+
+    <!-- other colour -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="light_blue_50">#FFE1F5FE</color>
+    <color name="light_blue_200">#FF81D4FA</color>
+    <color name="light_blue_600">#FF039BE5</color>
+    <color name="light_blue_900">#FF01579B</color>
+
+    <!-- priority colours -->
+    <color name="priority_green">#4CAF50</color>
+    <color name="priority_yellow">#FFC107</color>
+    <color name="priority_red">#E91E63</color>
+
+</resources>
