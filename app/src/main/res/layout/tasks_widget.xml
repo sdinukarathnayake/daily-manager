@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+style="@style/Widget.DailyManager.AppWidget.Container"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:minHeight="65dp"
+android:orientation="vertical"
+android:theme="@style/Theme.DailyManager.AppWidgetContainer"
+android:background="@color/blue_100">
+
+<TextView
+    android:id="@+id/widgetTaskTitle"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="35dp"
+    android:padding="5dp"
+    android:text="@string/view_task"
+    android:textSize="@dimen/h2_text"
+    android:textStyle="bold"
+    android:textColor="@color/blue_700"/>
+
+<ProgressBar
+    android:id="@+id/progressBar"
+    style="?android:attr/progressBarStyleHorizontal"
+    android:layout_width="match_parent"
+    android:layout_height="2dp"
+    android:background="@color/blue_700"
+    android:maxHeight="5dip" />
+
+<ListView
+    android:id="@+id/widgetTaskList"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content" />
+
+</LinearLayout>
