@@ -5,7 +5,7 @@ It provides a clean, user-friendly interface with essential features like task c
 
 ---
 
-## ✨ Features
+## Features
 
 - **Task Management**  
   Create, update, and delete tasks with details such as name, priority, and due date/time.
@@ -24,7 +24,7 @@ It provides a clean, user-friendly interface with essential features like task c
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - **Language:** Kotlin  
 - **IDE:** Android Studio  
@@ -32,11 +32,10 @@ It provides a clean, user-friendly interface with essential features like task c
 
 ---
 
-## 📸 Screenshots
+## Screenshots
 
 - Home screen with task list  
 - Task creation page with priority and deadline  
 - Task view with stopwatch  
 - Edit/Delete task functionality  
-- Widget displaying tasks  
-
+- Widget displaying tasks 
