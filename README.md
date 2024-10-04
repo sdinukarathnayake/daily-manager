@@ -34,8 +34,16 @@ It provides a clean, user-friendly interface with essential features like task c
 
 ## Screenshots
 
-- Home screen with task list  
-- Task creation page with priority and deadline  
+- Home screen with task list & Task creation page
+
+<img src="images/app-home.jpg" alt="Logo" width="500">
+
+
 - Task view with stopwatch  
-- Edit/Delete task functionality  
+
+<img src="images/stop-watch.jpg" alt="Logo" width="500">
+
+
 - Widget displaying tasks 
+
+<img src="images/widget.jpg" alt="Logo" width="500">
